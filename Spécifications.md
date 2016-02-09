@@ -36,15 +36,14 @@ La version 2 est écrite en AngularJS.
 
 ### Élément recherché
 
-Id
-Règle
-RM-RE_ELT-RECH_01
-Un élément recherché possède au moins les attributs suivants : un code, des mots clés, un nom.
-RM-RE_ELT-RECH_02
-Un code est unique, mais on ne tient pas compte de la casse.
-Exemple : les 2 identifiants sont identiques "Reem01" "reem01"
-RM-RE_ELT-RECH_03
-Un code est du texte.
+
+| Id  | Règle | Commentaire |
+| ------------- |: -------------: | ---------: |
+| RM-RE_ELT-RECH_01 | Un élément recherché possède au moins les attributs suivants : un code, des mots clés, un nom. | |
+| RM-RE_ELT-RECH_02 | Un code est unique, mais on ne tient pas compte de la casse. Exemple : les 2 identifiants sont identiques "Reem01" "reem01" | |
+| RM-RE_ELT-RECH_03 | Un code est du texte. | |
+
+
 RM-RE_ELT-RECH_04
 Un nom est du texte.
 RM-RE_ELT-RECH_05
