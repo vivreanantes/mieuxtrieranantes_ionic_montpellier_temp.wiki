@@ -29,45 +29,63 @@ La version 2 est écrite en AngularJS.
 ### Cas d’utilisation « Trouver un lieu »
 
 ### Cas d’utilisation « s’informer sur la filière tri »
-## Règles Métier
 
-### Règles métiers sur les recherches
+# Règles Métier
 
-Élément recherché
+## Règles métiers sur les recherches
 
-  --------------------- ------------------------------------------------------------------------------------------------
-  --------------------- ------------------------------------------------------------------------------------------------
+### Élément recherché
 
-Élément affichable
+Id
+Règle
+RM-RE_ELT-RECH_01
+Un élément recherché possède au moins les attributs suivants : un code, des mots clés, un nom.
+RM-RE_ELT-RECH_02
+Un code est unique, mais on ne tient pas compte de la casse.
+Exemple : les 2 identifiants sont identiques "Reem01" "reem01"
+RM-RE_ELT-RECH_03
+Un code est du texte.
+RM-RE_ELT-RECH_04
+Un nom est du texte.
+RM-RE_ELT-RECH_05
+Un élément recherché a si possible une image.
+RM-RE_ELT-RECH_06
+Un élément recherché a une source, qui contient la date.
 
-  -------------------- --
-  -------------------- --
+### Mots clés
 
-Mots clés
+RM-RE_MOTS-CLES_01
+Les mots clés sont séparés par le caractère ",".
+Exemples corrects : ",pomme","pomme,", "pomme"
+RM-RE_MOTS-CLES_02
+Il n’y a pas de caractères "espace" inutile.
+Exemple correct : "orange,pomme,"
+Exemple incorrect : "orange ,pomme,"
+RM-RE_MOTS-CLES_03
+Il n’y a pas d’accents dans les mots clés.
+Exemple : 'dechet'
 
-  ---------------------- --------------------------------------------------
-  ---------------------- --------------------------------------------------
 
 Modes de recherche
 
   ---------------------- -----------------------------------------------------------------------------------------------------------------------
   ---------------------- -----------------------------------------------------------------------------------------------------------------------
 
-1.  1.  1.  ### Règles métiers sur les remontées d'information
+## Règles métiers sur les remontées d'information
 
 Commentaires
 
   -------------------- -----------------------------------------------------------
   -------------------- -----------------------------------------------------------
 
-1.  1.  1.  ### Règles métiers sur les déchets
+### Règles métiers sur les déchets
 
 Déchets
 
   ------------------- --------------------------------------------------------------------------------------------------------------------------------
   ------------------- --------------------------------------------------------------------------------------------------------------------------------
 
-Catégories usuellles
+Catégories usuelles
 
   ------------------ ------------------------------------------------------------------------------------------------------------
   ------------------ ------------------------------------------------------------------------------------------------------------
@@ -82,7 +100,7 @@ Horaires
   -- -----------------------------------------------------------------------------------------------------------------------------
   -- -----------------------------------------------------------------------------------------------------------------------------
 
-1.  1.  1.  Règles métiers images
+## Règles métiers images
             ---------------------
 
 Images
@@ -95,7 +113,7 @@ Originaux
   -- --
   -- --
 
-1.  1.  1.  Règles métiers transverses
+## Règles métiers transverses
             --------------------------
 
   ------------------- ------------------------------------------------------------------------------------------------------------------------------
@@ -104,13 +122,13 @@ Originaux
   --------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
   --------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-1.  1.  1.  Règles métiers navigation
+## Règles métiers navigation
             -------------------------
 
   ------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------
   ------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------
 
-Règles métiers interactions avec le téléphone
+## Règles métiers interactions avec le téléphone
 
   ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
   ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
@@ -121,19 +139,19 @@ Règles métiers interactions avec le téléphone
   ------------------- ----------------------------------------------------------------------------------------------------
   ------------------- ----------------------------------------------------------------------------------------------------
 
-1.  1.  1.  Règles métiers accessibilité
+## Règles métiers accessibilité
             ----------------------------
 
   -------------------- --------------------------------------------------------------
   -------------------- --------------------------------------------------------------
 
-1.  1.  1.  Règles métiers Neutralité du net
+## Règles métiers Neutralité du net
             --------------------------------
 
   ----------------------- ------------------------------------------------------------------------------------------------
   ----------------------- ------------------------------------------------------------------------------------------------
 
-1.  1.  1.  Règles métiers paramétrage
+## Règles métiers paramétrage
             --------------------------
 
   -- --
@@ -147,21 +165,16 @@ Règles métiers interactions avec le téléphone
 1.  1.  1.  Règles métiers 
             ---------------
 
-  -- --
-  -- --
+# Temp
 
-1.  1.  <span id="anchor-17"></span>Autorisations
-        -----------------------------------------
+## Autorisations
 
-&lt; Définir comment est géré l’aspect autorisation. Sur la base de
-quels renseignements se fait l’autorisation ?Éventuellement évoquer les
-droits nécessaires à l’administration de ces autorisations. &gt;
 
 L’application fournit du contenu en lecture, mais pas de modification.
 Toutes les fonctionnalités sont donc accessibles à tous les
 utilisateurs.
 
-1.  1.  <span id="anchor-18"></span>Navigation
+## Navigation
         --------------------------------------
 
 &lt;Si l’application utilise des fonctions de « mailing » préciser ici
@@ -172,7 +185,7 @@ stockés et envoyés toutes les heures ;L’adresse mail utilisée pour le
 FROM est xxx ;L’administrateur de l’application est en copie de tous les
 mails… &gt;
 
-1.  1.  <span id="anchor-19"></span>Gestion des langues
+## Gestion des langues
         -----------------------------------------------
 
 &lt;Définir ici les règles de gestion des langues au sein de
@@ -183,7 +196,7 @@ passer d’une langue à l’autre ; Comment sauvegarder la préférence de
 l’utilisateur ; Est-ce que le navigateur choisit la langue « locale » au
 système, dans le cas d’une application web.…&gt;
 
-1.  1.  <span id="anchor-20"></span>Workflow
+>Workflow
         ------------------------------------
 
 &lt; Indiquer si l’application repose sur un Wokflow global de
