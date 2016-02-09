@@ -43,59 +43,151 @@ _Exemple : les 2 identifiants sont identiques "Reem01" "reem01"_
 
 RM-RE_ELT-RECH_03 : Un code est du texte.
 
-RM-RE_ELT-RECH_04 : Un nom est du texte.
+RM-RE_ELT-RECH_04 :
+Un nom est du texte.
 
-RM-RE_ELT-RECH_05 : Un élément recherché a si possible une image.
+RM-RE_ELT-RECH_05 :
+Un élément recherché a si possible une image.
 
 RM-RE_ELT-RECH_06 : Un élément recherché a une source, qui contient la date.
 
 ### Mots clés
 
-RM-RE_MOTS-CLES_01
+RM-RE_MOTS-CLES_01 : 
 Les mots clés sont séparés par le caractère ",".
-Exemples corrects : ",pomme","pomme,", "pomme"
-RM-RE_MOTS-CLES_02
-Il n’y a pas de caractères "espace" inutile.
-Exemple correct : "orange,pomme,"
-Exemple incorrect : "orange ,pomme,"
+_Exemples corrects : ",pomme","pomme,", "pomme"_
+
+RM-RE_MOTS-CLES_02 :
+Il n'y a pas de caractères "espace" inutile.
+_Exemple correct : "orange,pomme,"_
+_Exemple incorrect : "orange ,pomme,"_
+
 RM-RE_MOTS-CLES_03
 Il n’y a pas d’accents dans les mots clés.
-Exemple : 'dechet'
+_Exemple : 'dechet'_
 
+## Modes de recherche
 
-Modes de recherche
+RM-RE_MODE-RECH_01
+Il existe 2 modes de recherche : les recherches exactes et les recherches partielles
 
-  ---------------------- -----------------------------------------------------------------------------------------------------------------------
-  ---------------------- -----------------------------------------------------------------------------------------------------------------------
+RM-RE_MODE-RECH_02
+Dans les recherches partielles, une partie du mot peut être fourni.
+_Exemple : « ya » renvoie « pot de yaourt »_
+
+RM-RE_MODE-RECH_03
+Dans le cas des recherches exactes, le mot complet doit être fourni par l’utilisateur pour renvoyer le bon résultat .
+_Exemple : « yaourt » renvoie « pot de yaourt »_
+
+RM-RE_MODE-RECH_04
+Pour les recherches exactes, des mots approchants (prévus manuellement) renvoie aussi les résultats.
+_Exemple : mot clé « yaourt », mot approchant « yahourt »_
+
 
 ## Règles métiers sur les remontées d'information
 
-Commentaires
+### Commentaires
 
-  -------------------- -----------------------------------------------------------
-  -------------------- -----------------------------------------------------------
+RM-UP_COMMENT_01 :
+Un élément commentable possède obligatoirement un code.
 
-### Règles métiers sur les déchets
+RM-UP_COMMENT_02 :
+Un élément commentable peut avoir plusieurs commentaires.
 
-Déchets
+## Règles métiers sur les déchets
 
-  ------------------- --------------------------------------------------------------------------------------------------------------------------------
-  ------------------- --------------------------------------------------------------------------------------------------------------------------------
+### Déchets
 
-Catégories usuelles
+RM-DE_DECHET_01
+Un déchet est une sorte d’éléments recherchés (voir règles RM-RE_ELT-RECH_XX)
 
-  ------------------ ------------------------------------------------------------------------------------------------------------
-  ------------------ ------------------------------------------------------------------------------------------------------------
+RM-DE_DECHET_02
+Un déchet est une sorte d’éléments commentables (voir règles RM-UP_COMMENT_XX)
 
-Emplacements
+RM-DE_DECHET_03
+Un déchet possède (en plus des attributs d’un élément recherché) la notion de recyclable, une catégorie usuelle, des conseils.
 
-  -- ---------------------------------------------------------------------------------
-  -- ---------------------------------------------------------------------------------
+RM-DE_DECHET_04
+Il y a 3 valeurs possible pour recyclable :
+OUI,
+NON,
+NON mais ne pas mettre à la poubelle.
 
-Horaires
+RM-DE_DECHET_05
+Un déchet est rattaché à une (et une seule) catégorie usuelle.
 
-  -- -----------------------------------------------------------------------------------------------------------------------------
-  -- -----------------------------------------------------------------------------------------------------------------------------
+## Catégories usuelles
+
+RM-DE_CATUS_01
+Les catégories usuelles sont destinées à permettre à un utilisateur de retrouver naturellement son déchet.
+Exemple : le déchet « cannette » est dans la catégorie « Métal »
+
+RM-DE_CATUS_02
+Les catégories usuelles sont définies dans le tableur.
+_Exemple de catégories :_
+_Plastique Brique_
+_Papier Carton_
+_Métal_
+_Déchet vert Bois_
+_Verre Vaisselle_
+_Vêtement Tissu_
+_Encombrant Électronique_
+_Divers_
+_Médicament_
+_Toxique_
+
+## Règles métiers sur les lieux
+
+### Emplacements
+
+RM-LI_EMPLACEMENT_01
+Chaque lieu possède une latitude et une longitude
+
+RM-LI_EMPLACEMENT_02
+Les structures possèdent en plus une adresse, qui est une chaîne de caractères.
+_Exemple : "adresseTemp" : "Avenue du Professeur Jean Rouxel 44470 Carquefou"_
+
+RM-LI_EMPLACEMENT_03
+`Une adresse est découpée en 8 parties :`
+`adresse 1, adresse 2, adresse 3,`
+`code postal, ville, pays`
+`latitude, longitude,`
+`zone (exemple : quartier administratif)`
+
+### Horaires
+
+RM-LI_HORAIRES_01
+Plages horaire est une chaîne de caractères, qui est la concaténation de plusieurs plages horaires séparés par une virgule. 
+_Exemples :_
+_150115_je_14h30-19h00,210515_je_14h30-19h00,011015_je_14h30-19h00_
+_0101-3112_lu+ma+me+je+ve_10h00-12h30+14h00-19h00,0101-3112_sa_10h00-2h30,sauf_ferie_
+
+RM-LI_HORAIRES_02
+Les différentes parties de la plage horaires sont séparés par le caractère « _ ».
+
+RM-LI_HORAIRES_03
+Par partie, on concatène des infos via le caractère « + ».
+_Exemple :  lu+ma+me+je+ve_
+
+RM-LI_HORAIRES_04
+La première partie d’une plage horaire est le jour exact, ou les jours de début et de fin.
+Exemples : 150115
+                 0101-2305+
+RM-LI_HORAIRES_05
+La deuxième partie est les jours de la semaine (lu, ma, me, je, ve, sa et di).
+Exemples : lu+ma+me+je+ve
+RM-LI_HORAIRES_06
+La deuxième partie est les horaires de début et de fin.
+Exemples : 10h00-12h30+14h00-19h00
+RM-LI_HORAIRES_07
+
+Dans le cas où il n’y a pas de plage horaire, on affiche L’horaire (on ne peut pas calculer "ouvert aujourd’hui et demain).
+Exemple : 
+
+
+
+
+
 
 ## Règles métiers images
             ---------------------
