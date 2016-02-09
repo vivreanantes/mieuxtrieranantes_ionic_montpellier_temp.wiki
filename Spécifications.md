@@ -190,142 +190,147 @@ Exemple :
 
 
 ## Règles métiers images
-            ---------------------
 
-Images
+### Images
 
-  ------------------ ---------------------------------------------------------------------------------------------------------------
-  ------------------ ---------------------------------------------------------------------------------------------------------------
+RM-TR_IMAGE_01
+Les images affichées sont soit avec transparence au format PNG, soit en JPEG, soit en vectoriel (format SVG).
 
-Originaux
+RM-TR_IMAGE_02
+Les images PNG mesurent 100 par 100.
 
-  -- --
-  -- --
+RM-TR_IMAGE_03
+Les images communes sont mises dans le répertoire images.
+
+RM-TR_IMAGE_04
+Les images spécifiques sont mis dans le sous-répertoire images/<NOM_SPECIFIQUE>.
+_Exemple : images/montpellier._
+
+### Originaux
+
+RM-TR_ORIGINA_01
+On conserve l’original de l’image ayant permis de générer une image.
+
+RM-TR_ORIGINA_02
+On conserve une version grande (si possible 1240x1240) des images PNG.
+
+RM-TR_ORIGINA_02
+On conserve une version SVG du logo (permettant de le modifier facilement)
 
 ## Règles métiers transverses
-            --------------------------
 
-  ------------------- ------------------------------------------------------------------------------------------------------------------------------
-  ------------------- ------------------------------------------------------------------------------------------------------------------------------
+RM-TR_CHAINE_01
+Une “chaîne de données” ne peut pas contenir le caractère ", sauf s’il est précédé du caractère d’échappement \ .
+_Exemple OK : L’association 'Aremacs’._
+_Exemple OK : L’association \"Aremacs\"._
+_Exemple KO : L’association "Aremacs"._
 
-  --------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
-  --------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+RM-TR_CHAINE_02
+Une “chaîne de données sans accents” respecte la règle des chaînes de données (CHAINE_01) et ne peut contenir aucun accent.
+
+RM-TR_LIBELLES_01
+Certains textes ne sont pas spécifiés dans les JSON, mais sont remplacés par l’application.
+Exemple : le texte détaillant un conteneur (ce qu’il peut accueillir) – qui correspond à 'descr' – est remplacé au moment de l’affichage, selon le mode de collecte.
+
+RM-TR_LIBELLES_02
+Les libellés communs à l’application sont regroupés dans « libelles_commun »
+
+RM-TR_LIBELLES_02
+Les libellés spécifiques sont regroupés dans « libelles_specifiques ». Ils proviennent des tableurs.
+
+RM-TR_LIBELLES_03
+Les libellés peuvent correspondre à des templates.
+_Exemple : La structure {nom} est situé à {adresse}._
+
 
 ## Règles métiers navigation
-            -------------------------
 
-  ------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------
-  ------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------
+RM-TR_NAVIG_01
+Le bouton “y aller” permet de lancer L’application Android associé aux itinéraires, ou sur un PC d’ouvrir le site google maps.
+
+RM-TR_NAVIG_02
+Le bouton “appeler” permet de lancer L’application Android associé aux itinéraires, ou sur un PC d’ouvrir le site google maps.
+
+RM-TR_NAVIG_03
+Le bouton “écrire” permet de téléphoner.
+
+RM-TR_NAVIG_04
+Il est possible d’accéder à une page particulière avec une url spécifique (ceci est nécessaire aux réseaux sociaux) ;
+
+RM-TR_NAVIG_05
+Le bouton 'retour' du téléphone permet de quitter l’application si il est appelé depuis la page d’accueil. Il demande cependant une confirmation.
+
+RM-TR_NAVIG_06
+Le bouton 'retour' du téléphone permet de revenir à la page supérieure s’il est appelé en dehors de la page d’accueil.
+`« page supérieure » correspond au schéma de navigation.`
 
 ## Règles métiers interactions avec le téléphone
 
-  ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
-  ---------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+RM-TR_TELEPHONE_01
+L’application ne nécessite pas les droits de connexion internet : les formulaires sont remplacés par des liens mailto, les actualités ne sont pas récupérées.
 
-1.  1.  1.  Règles métiers gestion des langues
-            ----------------------------------
+RM-TR_TELEPHONE_02
+Durant le chargement de l’application, on affiche le logo et un texte qui décrit les dernières évolutions.
 
-  ------------------- ----------------------------------------------------------------------------------------------------
-  ------------------- ----------------------------------------------------------------------------------------------------
+### Règles métiers gestion des langues
+
+RM-LA_LANGUE_01
+L’application fonctionne au démarrage en français.
+
+RM-LA_LANGUE_02
+L’application peut être utilisée dans d’autres langues, définies au départ : anglais actuellement.
+
+RM-LA_LANGUE_03
+Si sa traduction n’existe pas, on affiche le mot en français.
+
+RM-LA_LANGUE_04
+Le drapeau représente la langue courante.
+
+RM-LA_LANGUE_05
+On bascule dans une autre langue en cliquant sur un drapeau.
+
+RM-LA_LANGUE_06
+Les recherches s’effectuent sur les mots clés dans la langue courante.
+
+RM-LA_LANGUE_07
+Les données présentées sont celles de la langue courante.
 
 ## Règles métiers accessibilité
-            ----------------------------
 
-  -------------------- --------------------------------------------------------------
-  -------------------- --------------------------------------------------------------
+RM-PA_ACCESSI_01
+L’application respecte le niveau d’accessibilité WCAG2.0 AA.
 
 ## Règles métiers Neutralité du net
-            --------------------------------
 
-  ----------------------- ------------------------------------------------------------------------------------------------
-  ----------------------- ------------------------------------------------------------------------------------------------
+RM-PA_NEUTRALITE_01
+Le même contenu est présenté pour les versions « application » ou la version « site internet »
 
 ## Règles métiers paramétrage
-            --------------------------
 
-  -- --
-  -- --
+RM-PA_NEUTRALITE_01
+Le même contenu est présenté pour les versions « application » ou la version « site internet »
 
-1.  1.  1.  
+RM-TR_ORIGINA_01
+On conserve l’original de l’image ayant permis de générer une image.
 
-  -- --
-  -- --
+RM-TR_ORIGINA_02
+On conserve une version grande (si possible 1240x1240) des images PNG.
 
-1.  1.  1.  Règles métiers 
-            ---------------
+RM-TR_ORIGINA_02
+On conserve une version SVG du logo (permettant de le modifier facilement)
 
-# Temp
+# Fonctionnalités détaillées
 
-## Autorisations
-
-
-L’application fournit du contenu en lecture, mais pas de modification.
-Toutes les fonctionnalités sont donc accessibles à tous les
-utilisateurs.
-
-## Navigation
-        --------------------------------------
-
-&lt;Si l’application utilise des fonctions de « mailing » préciser ici
-de quelle façon doit être utilisé l’outil mail.
-
-Exemples : L’application envoi le mail immédiatement ; Les mails sont
-stockés et envoyés toutes les heures ;L’adresse mail utilisée pour le
-FROM est xxx ;L’administrateur de l’application est en copie de tous les
-mails… &gt;
-
-## Gestion des langues
-        -----------------------------------------------
-
-&lt;Définir ici les règles de gestion des langues au sein de
-l’application.
-
-Préciser quelles sont les langues que l’application gère ; Comment
-passer d’une langue à l’autre ; Comment sauvegarder la préférence de
-l’utilisateur ; Est-ce que le navigateur choisit la langue « locale » au
-système, dans le cas d’une application web.…&gt;
-
->Workflow
-        ------------------------------------
-
-&lt; Indiquer si l’application repose sur un Wokflow global de
-validation &gt;
-
-1.  1.  <span id="anchor-21"></span>Accessibilité
-        -----------------------------------------
-
-&lt; Définir ici quels sont les moyens mis en place au sein de
-l’application pour une utilisation par les personnes déficientes
-visuelles ou pour tout autre type de handicap.&gt;
-
-1.  1.  <span id="anchor-22"></span>Traitements planifiés
-        -------------------------------------------------
-
-&lt; Fournir ici la liste des traitements planifiés.Indiquer la
-fréquence, l’horaire de démarrage.&gt;
-
-1.  <span id="anchor-23"></span>Diagrammes d’activités
-    ==================================================
-
-&lt; Insérer ici les diagrammes d’activités principaux, en particulier
-si l’application repose sur un Workflow de validation &gt;
-
-1.  <span id="anchor-24"></span>Fonctionnalités détaillées
-    ======================================================
-
-&lt;Décrire ici de manière globale les relations entre chaque
-fonctionnalité du projet. En quelques lignes.&gt;
-
-Recherche unique
+## Recherche unique
 
 Sur la première page, L’utilisateur a possibilité de trouver directement
 ce qu'il cherche concernant le tri : une association, un déchet…
 
-Exemple : Jean cherche comment trier une bouteille de vin : il tape
-« vin ». L’application fournit une liste comportant « bouteille de
-vin », « bouchon de liège », « impasse du vin ».
+_Exemple : Jean cherche comment trier une bouteille de vin : il tape_
+_« vin ». L’application fournit une liste comportant « bouteille de_
+_vin », « bouchon de liège », « impasse du vin »._
 
-Recherche intelligente
+## Recherche intelligente
 
 -   Plusieurs termes.
 
@@ -347,109 +352,14 @@ Recherche intelligente
 
     Pour une recherche, les accents ne sont pas pris en compte.
 
-    Exemple “lamoricière” équivaut à “lamoriciere”.
+    _Exemple “lamoricière” équivaut à “lamoriciere”._
 
 Pour les lieux, on présente par les lieux présentés en fonction de la
 distance vis à vis de la localisation actuelle.
 
-Sur les recherches par adresse, on ne garde que le nom. Exemple “rue de
-Lamoricière” correspond à la recherche “lamoricière”.
-
-1.  1.  <span id="anchor-25"></span>Fonctionnalité “Nom” / Evolution “nom”
-        ------------------------------------------------------------------
-
-        1.  ### <span id="anchor-26"></span>Description
-
-&lt;Description du processus, de la fonctionnalité d’un point de vue
-utilisateur &gt;
-
-&lt;Pour chaque fonctionnalité présentée, décrire CE QU’ELLE FAIT et non
-pas COMMENT elle le fait.&gt;
-
-1.  1.  1.  ### <span id="anchor-27"></span>Règles métier
-
-&lt;Règles métiers, règles de gestion associés à la fonctionnalité
-décrite. &gt;
-
-  ---- -------------------------
-  ---- -------------------------
-
-1.  1.  1.  ### <span id="anchor-28"></span>Données
-
-&lt;Faire le distinguo entre les données fournies à la fonctionnalité
-(en entrée) des données gérées par la fonctionnalité (traitement) de
-celles générées (en sortie).
-
-Faire une description détaillée des données si nécessaire: : Name – Code
-- Abréviation/Short description - Type (texte, numeric..) – Length –
-Semantic - Référence values list - Value limits
-
-Lister toutes les données nécessaires (de référence)&gt;
-
-1.  1.  1.  ### <span id="anchor-29"></span>Ecrans / Affichage
-
-&lt;Présenter les règles spécifiques à cette fonctionnalité en terme
-d’affichage, de gestion des règles d’ergonomie, de transition entre les
-écrans, de formatage de données, de contrôles fait sur les saisies
-utilisateur, …
-
-Lister l’ensemble des éléments présentés à l’utilisateur: menu, boutons,
-listbox….&gt;
-
-1.  1.  1.  ### <span id="anchor-30"></span>Interconnexions
-
-<span id="anchor-31"></span>&lt;Liste les applications ou autres
-fonctions avec lesquelles des données sont échangées.
-
-Définir les règles d’échange:
-
-Type de communication (Synchrone, asynchrone)
-
-Fréquence (Quotidien, Hebdomadaire, Mensuel, Annuel, …)
-
-Volumétrie
-
-Mécanismes de sécurité
-
-Principes d’alertes / Surveillance
-
-…
-
-&gt;
-
-1.  1.  1.  ### <span id="anchor-32"></span>Workflow
-
-&lt; Indiquer si la fonctionnalité repose sur un Wokflow de validation
-&gt;
-
-1.  1.  1.  ### <span id="anchor-33"></span>Rapports
-
-&lt;Décrire de manière exhaustive le contenu du rapport :
-
-Différentes sections de données (structuration hiérarchique, …) mode de
-sélection des données
-
-Type de présentation (Impression, Fichier texte, Export vers Excel, PDF,
-…)
-
-Template utilisé si particuliers
-
-Liste des colonnes, …&gt;
-
-1.  1.  1.  ### <span id="anchor-34"></span>Aide utilisateur
-
-&lt;Définir, si nécessaire, le mode d’aide qui est proposé à
-l’utilisateur pour la fonctionnalité: Manuel Utilisateur, Aide en ligne,
-Info bulle… &gt;
-
-1.  1.  <span id="anchor-35"></span>Fonctionnalité “Nom” / Evolution “nom”
-        ------------------------------------------------------------------
-
-        1.  ### <span id="anchor-36"></span>Description
-
-        2.  ### <span id="anchor-37"></span>Règles métier
-
-…
+Sur les recherches par adresse, on ne garde que le nom.
+_Exemple “rue de_
+_Lamoricière” correspond à la recherche “lamoricière”._
 
 # Annexes
 
