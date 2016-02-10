@@ -307,17 +307,15 @@ Le même contenu est présenté pour les versions « application » ou la vers
 
 ## Règles métiers paramétrage
 
-RM-PA_NEUTRALITE_01
-Le même contenu est présenté pour les versions « application » ou la version « site internet »
+RM-PA_LANGUE_01
+On peut sauver la langue de l'utilisateur
 
-RM-TR_ORIGINA_01
-On conserve l’original de l’image ayant permis de générer une image.
+RM-PA_ADRESSE_02
+On peut stocker l’adresse du domicile dans le paramétrage, pour donner des résultats plus précis.
 
-RM-TR_ORIGINA_02
-On conserve une version grande (si possible 1240x1240) des images PNG.
-
-RM-TR_ORIGINA_02
-On conserve une version SVG du logo (permettant de le modifier facilement)
+RM-PA-ADAP_01
+On peut basculer le code source de l'application en modifiant une chaine de caractère "adaptation". Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
+_Exemple : voir index.html_
 
 # Fonctionnalités détaillées
 
