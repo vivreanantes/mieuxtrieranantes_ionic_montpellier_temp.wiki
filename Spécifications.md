@@ -317,6 +317,9 @@ RM-PA-ADAP_01
 On peut basculer le code source de l'application en modifiant une chaine de caractère "adaptation". Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
 _Exemple : voir index.html_
 
+RM-PA-VERSAPPLI_01
+On modifie la version de l'application en modifiant certains fichiers de configuration. Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
+
 # Fonctionnalités détaillées
 
 ## Recherche unique
