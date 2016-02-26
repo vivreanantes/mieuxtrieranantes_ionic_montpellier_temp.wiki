@@ -32,6 +32,19 @@ cordova@5.4.1 C:\Users\romeo\AppData\Roaming\npm\node_modules\cordova
 
 └── cordova-lib@5.4.1 (valid-identifier@0.0.1, opener@1.4.1, properties-parser@0.2.3, nopt@3.0.6, rc@0.5.2, semver@4.3.6, shelljs@0.3.0, dep-graph@1.1.0, npmconf@2.1.2, xcode@0.8.0, init-package-json@1.9.1, cordova-serve@1.0.0, request@2.47.0, tar@1.0.2, glob@4.0.6, aliasify@1.8.0, cordova-app-hello-world@3.10.0, cordova-js@4.1.2, npm@2.14.15)
 
+### Installation de Local Storage
+
+cd C:\dev\github-repositories\mieuxtrieranantes_ionic
+
+npm install angular-local-storage
+
+> C:\Users\Chris>cd C:\dev\github-repositories\mieuxtrieranantes_ionic
+> C:\dev\github-repositories\mieuxtrieranantes_ionic>npm install angular-local-storage
+> npm WARN package.json mieuxtrieranantes@1.0.0 No repository field.
+> npm WARN package.json mieuxtrieranantes@1.0.0 No README data
+> npm WARN package.json mieuxtrieranantes@1.0.0 No license field.
+> angular-local-storage@0.2.6 node_modules\angular-local-storage
+
 ### Montage projet MTN
 
 Dézipper l’archive du projet dans le répertoire souhaité
