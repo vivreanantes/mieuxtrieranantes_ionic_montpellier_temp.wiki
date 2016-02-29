@@ -311,7 +311,19 @@ RM-PA_LANGUE_01
 On peut sauver la langue de l'utilisateur
 
 RM-PA_ADRESSE_02
-On peut stocker l’adresse du domicile dans le paramétrage, pour donner des résultats plus précis.
+On peut sauver l’adresse du domicile dans le paramétrage, pour donner des résultats plus précis.
+
+RM-PA_SAUVE_01
+Le paramétrage de l'application est conservé si on quitte l'application et que l'on relance.
+
+RM-PA_SAUVE_02
+L'utilisateur peut supprimer le paramétrage de l'application.
+
+RM-PA_BOUTON_01
+Un bouton permet d'accéder à la page de paramétrage.
+
+RM-PA_BOUTON_02
+Le bouton paramétrage change d'aspect si le paramétrage n'a pas été réalisé.
 
 RM-PA-ADAP_01
 On peut basculer le code source de l'application en modifiant une chaine de caractère "adaptation". Les endroits de cette modification sont spécifiés avec l'identifiant de cette règle métier.
