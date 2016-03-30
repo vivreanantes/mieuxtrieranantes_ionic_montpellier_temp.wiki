@@ -1,1 +1,1 @@
-cf https://github.com/vivreanantes/mieuxtrieranantes_ionic/wiki/Sp%C3%A9cifications
+cf https://github.com/vivreanantes/mieuxtrieranantes_ionic/wiki/Specifications
